@@ -8,7 +8,7 @@ Estudante de Ciência da Computação (Universidade Presbiteriana Mackenzie) com
 
 | # | Projeto | Tecnologias | Status |
 |---|---------|-------------|--------|
-| 1 | [Análise de sinistralidade e perfil de risco](./01-analise-sinistralidade) | Python, Pandas, Matplotlib | 🚧 Em andamento |
+| 1 | [Análise de sinistralidade e perfil de risco](./01-analise-sinistralidade) | Python, Pandas, Matplotlib | ✅ Análise exploratória concluída |
 | 2 | [Pipeline ETL de dados de seguros](./02-pipeline-etl-seguros) | Python, SQL, PostgreSQL, Power BI | 📋 Planejado |
 | 3 | [Pipeline orquestrado com Airflow e Docker](./03-pipeline-airflow-docker) | Airflow, Docker, Python | 📋 Planejado |
 
